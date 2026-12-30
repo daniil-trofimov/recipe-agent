@@ -9,7 +9,7 @@ def evaluate_recipe(user_products: list[str], recipe: dict) -> dict:
             matched.append(i)
         else:
             missing.append(i)
-    score = len(matched) / len(missing)
+    score = len(matched) / len(ingredients)
     return {
         "matched": matched,
         "missing": missing,
