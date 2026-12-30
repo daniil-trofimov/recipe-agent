@@ -8,7 +8,7 @@ You enter a list of ingredients (e.g. `chicken, rice, onion`). The agent parses 
 
 ## How it works
 
-The project is split into four modules:
+The project is split into five modules:
 
 - `recipes.py` — database of 24 recipes (ingredients + description)
 - `parser.py` — turns the user input string into a clean list of ingredients
